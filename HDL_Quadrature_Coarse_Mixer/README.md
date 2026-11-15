@@ -35,3 +35,7 @@ $$
 $$
 e^{x + iy} = e^x \cdot \left(\cos(y) + i\sin(y)\right)
 $$
+
+```math
+e^{i\(\varphi\)} \(= \cos(\varphi) + i\sin(\varphi)\)
+```
