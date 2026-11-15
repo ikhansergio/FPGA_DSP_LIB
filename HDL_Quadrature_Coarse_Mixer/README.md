@@ -82,3 +82,27 @@ e^{z} = e^{x + iy} = e^{x} \(\cdot \left(\cos(y) + i\sin(y)\right)\)
 ```
 
 
+
+Гармоническое колебание с круговой частотой $`\omega`$ и начальной фазой $`\varphi_0`$ можно представить в комплексной форме через формулу Эйлера:
+
+```math
+e^{i\((\omega t + \varphi_0)\)} \(= \cos(\omega t + \varphi_0) + i\sin(\omega t + \varphi_0)\)
+```
+
+Если ввести комплексную амплитуду $`\dot{A} = A e^{i\varphi_0}`$, то сигнал записывается компактно:
+
+```math
+\(\dot{s}(t) = \dot{A}\) e^{i\(\omega\) t} = A e^{i\((\omega t + \varphi_0)\)}
+```
+
+Выделение действительной и мнимой частей сигнала (косинусной и синусной составляющих):
+
+```math
+\(\cos(\omega t) = \operatorname{Re}\left(e^{i\omega t}\right) = \frac\){e^{i\(\omega\) t} + e^{-i\(\omega\) t}}{2}
+```
+
+```math
+\(\sin(\omega t) = \operatorname{Im}\left(e^{i\omega t}\right) = \frac\){e^{i\(\omega\) t} - e^{-i\(\omega\) t}}{2i}
+```
+
+
