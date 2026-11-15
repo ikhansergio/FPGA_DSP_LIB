@@ -39,3 +39,9 @@ $$
 ```math
 e^{i\(\varphi\)} \(= \cos(\varphi) + i\sin(\varphi)\)
 ```
+
+
+Выражение тригонометрических функций через комплексную экспоненту:
+$$
+\cos(\varphi) = \frac{e^{i\varphi} + e^{-i\varphi}}{2}, \qquad \sin(\varphi) = \frac{e^{i\varphi} - e^{-i\varphi}}{2i}
+$$
