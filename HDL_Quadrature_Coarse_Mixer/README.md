@@ -45,3 +45,10 @@ e^{i\(\varphi\)} \(= \cos(\varphi) + i\sin(\varphi)\)
 $$
 \cos(\varphi) = \frac{e^{i\varphi} + e^{-i\varphi}}{2}, \qquad \sin(\varphi) = \frac{e^{i\varphi} - e^{-i\varphi}}{2i}
 $$
+
+
+Выражение тригонометрических функций через комплексную экспоненту:
+
+```math
+\cos(\varphi) = \frac{e^{i\varphi} + e^{-i\varphi}}{2}, \qquad \sin(\varphi) = \frac{e^{i\varphi} - e^{-i\varphi}}{2i}
+```
