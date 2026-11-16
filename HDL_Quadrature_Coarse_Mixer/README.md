@@ -1,49 +1,51 @@
 A HDL_Quadrature_Coarse_Mixer  is used to shift the spectrum of a complex signal by a fixed frequency value. The available shift values ​​are  $\pm F_{sample}/4$ and $F_{sample}/2$. This is because these specific frequencies do not require complex mathematical computations for their synthesis. The complex multiplication operations are replaced by the swapping of quadrature components and the inversion of the quadrature components of the input signal.
 
-Complex frequency is described by Euler's formula:
+The complex frequency is described by Euler's formula:
 
 ```math
 A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\cdot A\cdot\sin(\omega t + \varphi_0) = Re( t ) + i\cdot Im( t )
 ```
 
+The complex frequency, described by Euler's formula for a local oscillator, is given by:
+
 ```math
-e^{i\cdot(\omega_{NCO} \cdot t )} = cos(\omega_{NCO} \cdot t ) + i\cdot \sin(\omega_{NCO} \cdot t ) = Re_{NCO}( t ) + i\cdot Im_{NCO}( t )
+e^{i\cdot(\omega_{LO} \cdot t )} = cos(\omega_{LO} \cdot t ) + i\cdot \sin(\omega_{LO} \cdot t ) = Re_{LO}( t ) + i\cdot Im_{LO}( t )
 ```
 
-NCO samples for $+ F_{sample}/4$:
+LO samples for $+ F_{sample}/4$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |
 	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
 	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |
 
-NCO samples for $- F_{sample}/4$:
+LO samples for $- F_{sample}/4$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 270 | $3\cdot\pi/4$ | 0 | -1 |
 	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
 	| 3 | 90 | $1\cdot\pi/4$ | 0 | 1 |
 
-NCO samples for $\pm F_{sample}/2$:
+LO samples for $\pm F_{sample}/2$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 180 | $2\cdot\pi/4$ | -1 | 0 |
 	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 3 | 180 | $2\cdot\pi/4$ | -1 | 0 |
 
-NCO samples for $\pm F_{sample}$ (no shift, transit mode):
+LO samples for $\pm F_{sample}$ (no shift, transit mode):
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 0 | $0\cdot\pi/4$ | 1 | 0 |
