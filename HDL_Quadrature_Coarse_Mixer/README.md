@@ -10,11 +10,10 @@ A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\c
 e^{i\cdot(\omega_{NCO} \cdot t )} = cos(\omega_{NCO} \cdot t ) + i\cdot \sin(\omega_{NCO} \cdot t ) = Re_{NCO}( t ) + i\cdot Im_{NCO}( t )
 ```
 
-
 NCO samples for $+ F_{sample}/4$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $Im_{NCO}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Im_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |
@@ -24,7 +23,7 @@ NCO samples for $+ F_{sample}/4$:
 NCO samples for $- F_{sample}/4$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $Im_{NCO}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Im_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 270 | $3\cdot\pi/4$ | 0 | -1 |
@@ -34,7 +33,7 @@ NCO samples for $- F_{sample}/4$:
 NCO samples for $\pm F_{sample}/2$:
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $Im_{NCO}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Im_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 180 | $2\cdot\pi/4$ | -1 | 0 |
@@ -44,7 +43,7 @@ NCO samples for $\pm F_{sample}/2$:
 NCO samples for $\pm F_{sample}$ (no shift, transit mode):
 *      0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $Im_{NCO}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
+	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Im_{NCO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{NCO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 0 | $0\cdot\pi/4$ | 1 | 0 |
