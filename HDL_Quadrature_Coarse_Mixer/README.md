@@ -1,12 +1,12 @@
 A HDL_Quadrature_Coarse_Mixer  is used to shift the spectrum of a complex signal by a fixed frequency value. The available shift values ​​are  $\pm F_{sample}/4$ and $F_{sample}/2$. This is because these specific frequencies do not require complex mathematical computations for their synthesis. The complex multiplication operations are replaced by the swapping of quadrature components and the inversion of the quadrature components of the input signal.
 
-The complex frequency is described by Euler's formula:
+In general, complex frequency can be described by Euler's formula:
 
 ```math
 A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\cdot A\cdot\sin(\omega t + \varphi_0) = Re( t ) + i\cdot Im( t )
 ```
 
-The complex frequency, described by Euler's formula for a local oscillator, is given by:
+The frequency of the local oscillator (LO), described by Euler's formula, is given by:
 
 ```math
 e^{i\cdot(\omega_{LO} \cdot t )} = cos(\omega_{LO} \cdot t ) + i\cdot \sin(\omega_{LO} \cdot t ) = Re_{LO}( t ) + i\cdot Im_{LO}( t )
