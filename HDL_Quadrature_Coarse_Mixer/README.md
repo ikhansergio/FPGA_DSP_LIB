@@ -5,3 +5,12 @@ Complex frequency is described by Euler's formula:
 ```math
 A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\cdot A\cdot\sin(\omega t + \varphi_0)
 ```
+NCO samples for $+ F_{sample}/4$:
+*      0, 1, 2, 3
+
+	| Index | Phase, deg | Phase, rad | Re ($\cos(\varphi_0)$)  | Im |
+	| :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |
+	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
+	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |
