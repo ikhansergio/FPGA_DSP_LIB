@@ -12,6 +12,12 @@ The frequency of the local oscillator (LO), described by Euler's formula, is giv
 e^{i\cdot(\omega_{LO} \cdot t )} = cos(\omega_{LO} \cdot t ) + i\cdot \sin(\omega_{LO} \cdot t ) = Re_{LO}( t ) + i\cdot Im_{LO}( t )
 ```
 
+For digital implementation, the time variable t is replaced by the sample index n.
+
+```math
+e^{i\cdot(\omega_{LO} \cdot n )} = cos(\omega_{LO} \cdot n ) + i\cdot \sin(\omega_{LO} \cdot n ) = Re_{LO}( n ) + i\cdot Im_{LO}( n )
+```
+
 LO samples for $+ F_{sample}/4$:
 *      0, 1, 2, 3
 
