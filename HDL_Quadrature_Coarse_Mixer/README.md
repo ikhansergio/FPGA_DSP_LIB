@@ -21,6 +21,16 @@ NCO samples for $- F_{sample}/4$:
 	| Index,n | Phase, deg | Phase, rad | $\cos(\varphi_n)$ (Re)  | $\sin(\varphi_n)$ (Im) |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 270 | $1\cdot\pi/4$ | 0 | -1 |
+	| 1 | 270 | $3\cdot\pi/4$ | 0 | -1 |
 	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
-	| 3 | 90 | $3\cdot\pi/4$ | 0 | 1 |
+	| 3 | 90 | $1\cdot\pi/4$ | 0 | 1 |
+
+NCO samples for $\pm F_{sample}/2$:
+*      0, 1, 2, 3
+
+	| Index,n | Phase, deg | Phase, rad | $\cos(\varphi_n)$ (Re)  | $\sin(\varphi_n)$ (Im) |
+	| :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 1 | 180 | $2\cdot\pi/4$ | -1 | 0 |
+	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 3 | 180 | $2\cdot\pi/4$ | -1 | 0 |
