@@ -8,7 +8,7 @@ A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\c
 NCO samples for $+ F_{sample}/4$:
 *      0, 1, 2, 3
 
-	| Index | Phase, deg | Phase, rad | Re ($\cos(\varphi_0)$)  | Im |
+	| Index,n | Phase, deg | Phase, rad | $\cos(\varphi_n)$ (Re)  | $\sin(\varphi_n)$ (Im) |
 	| :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
 	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |
