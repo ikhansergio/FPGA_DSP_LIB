@@ -105,3 +105,53 @@ LO samples for $\pm F_{sample}$ (no shift, transit mode):
 	| 1 | 90 | $1\cdot\pi/2$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
 	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
 	| 3 | 270 | $3\cdot\pi/2$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
+
+
+<div align="center">
+<table>
+  <thead>
+    <tr>
+      <th><sub>Index, n</sub></th>
+      <th><sub>Phase, deg</sub></th>
+      <th><sub>Phase, rad</sub></th>
+      <th><sub>Re<sub>LO</sub></sub></th>
+      <th><sub>Im<sub>LO</sub></sub></th>
+      <th><sub>Re<sub>INn</sub></sub></th>
+      <th><sub>Im<sub>INn</sub></sub></th>
+      <th><sub>Mixing</sub></th>
+      <th><sub>Re<sub>MIXn</sub></sub></th>
+      <th><sub>Im<sub>MIXn</sub></sub></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td><td>0</td><td>0·π/2</td>
+      <td>1</td><td>0</td>
+      <td>Re<sub>IN0</sub></td><td>Im<sub>IN0</sub></td>
+      <td><sub>(1·Re<sub>IN0</sub> − 0·Im<sub>IN0</sub>) + j·(1·Im<sub>IN0</sub> + 0·Re<sub>IN0</sub>)</sub></td>
+      <td>Re<sub>IN0</sub></td><td>Im<sub>IN0</sub></td>
+    </tr>
+    <tr>
+      <td>1</td><td>90</td><td>1·π/2</td>
+      <td>0</td><td>1</td>
+      <td>Re<sub>IN1</sub></td><td>Im<sub>IN1</sub></td>
+      <td><sub>(0·Re<sub>IN1</sub> − 1·Im<sub>IN1</sub>) + j·(0·Im<sub>IN1</sub> + 1·Re<sub>IN1</sub>)</sub></td>
+      <td>−Im<sub>IN1</sub></td><td>Re<sub>IN1</sub></td>
+    </tr>
+    <tr>
+      <td>2</td><td>180</td><td>2·π/2</td>
+      <td>−1</td><td>0</td>
+      <td>Re<sub>IN2</sub></td><td>Im<sub>IN2</sub></td>
+      <td><sub>(−1·Re<sub>IN2</sub> − 0·Im<sub>IN2</sub>) + j·(−1·Im<sub>IN2</sub> + 0·Re<sub>IN2</sub>)</sub></td>
+      <td>−Re<sub>IN2</sub></td><td>−Im<sub>IN2</sub></td>
+    </tr>
+    <tr>
+      <td>3</td><td>270</td><td>3·π/2</td>
+      <td>0</td><td>−1</td>
+      <td>Re<sub>IN3</sub></td><td>Im<sub>IN3</sub></td>
+      <td><sub>(0·Re<sub>IN3</sub> + 1·Im<sub>IN3</sub>) + j·(0·Im<sub>IN3</sub> − 1·Re<sub>IN3</sub>)</sub></td>
+      <td>Im<sub>IN3</sub></td><td>−Re<sub>IN3</sub></td>
+    </tr>
+  </tbody>
+</table>
+</div>
