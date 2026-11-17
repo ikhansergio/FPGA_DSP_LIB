@@ -67,3 +67,10 @@ LO samples for $\pm F_{sample}$ (no shift, transit mode):
 	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
 	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
 	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
+
+	| Index,<br>n | Phase,<br>deg | Phase,<br>rad |$I_{LOn}$|$Q_{LOn}$|$I_{INn}$|$Q_{INn}$|Mixing|$I_{MIXn}$|$Q_{MIXn}$|
+	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$I_{IN0}$|$Q_{IN0}$| $(1\cdot I_{IN0} - 0\cdot Q_{IN0} )+j\cdot (1\cdot Q_{IN0} + 0\cdot I_{IN0})$ |$I_{IN0}$|$Q_{IN0}$|
+	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$I_{IN1}$|$Q_{IN1}$| $(0\cdot I_{IN1} - 1\cdot Q_{IN1} )+j\cdot (0\cdot Q_{IN1} + 1\cdot I_{IN1})$ |$-Q_{IN1}$|$I_{IN1}$|
+	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$I_{IN2}$|$Q_{IN2}$| $(-1\cdot I_{IN2} - 0\cdot Q_{IN2} )+j\cdot (-1\cdot Q_{IN2} + 0\cdot I_{IN2})$ |$-I_{IN2}$|$-Q_{IN2}$|
+	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$I_{IN3}$|$Q_{IN3}$| $(0\cdot I_{IN3} +1\cdot Q_{IN3} )+j\cdot (0\cdot Q_{IN3} -1\cdot I_{IN3})$ |$Q_{IN3}$|$-I_{IN3}$|
