@@ -61,9 +61,9 @@ LO samples for $\pm F_{sample}$ (no shift, transit mode):
 
 
 
-	| Index,n | Phase, deg | Phase, rad |$Re_{LO}$|$Im_{LO}$|$Re_{INn}$|$Im_{INn}$|---|
-	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |
-	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |
-	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |
+	| Index,n | Phase, deg | Phase, rad |$Re_{LO}$|$Im_{LO}$|$Re_{INn}$|$Im_{INn}$|Mixing|$Re_{MIXn}$|$Im_{MIXn}$|
+	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
+	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
+	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
+	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
