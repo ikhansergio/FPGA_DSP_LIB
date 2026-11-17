@@ -23,40 +23,40 @@ LO samples for $+ F_{sample}/4$:
 
 	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
-	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 90 | $1\cdot\pi/2$ | 0 | 1 |
+	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |
+	| 3 | 270 | $3\cdot\pi/2$ | 0 | -1 |
 
 LO samples for $- F_{sample}/4$:
 *      0, 1, 2, 3
 
 	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 270 | $3\cdot\pi/4$ | 0 | -1 |
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |
-	| 3 | 90 | $1\cdot\pi/4$ | 0 | 1 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 270 | $3\cdot\pi/2$ | 0 | -1 |
+	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |
+	| 3 | 90 | $1\cdot\pi/2$ | 0 | 1 |
 
 LO samples for $\pm F_{sample}/2$:
 *      0, 1, 2, 3
 
 	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 180 | $2\cdot\pi/4$ | -1 | 0 |
-	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 3 | 180 | $2\cdot\pi/4$ | -1 | 0 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 180 | $2\cdot\pi/2$ | -1 | 0 |
+	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 3 | 180 | $2\cdot\pi/2$ | -1 | 0 |
 
 LO samples for $\pm F_{sample}$ (no shift, transit mode):
 *      0, 1, 2, 3
 
 	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 3 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 3 | 0 | $0\cdot\pi/2$ | 1 | 0 |
 
 
 *      Test Tables 
@@ -65,44 +65,43 @@ LO samples for $\pm F_{sample}$ (no shift, transit mode):
 
 	| Index,n | Phase, deg | Phase, rad | $Re_{LO}(n),$<br>$\cos(\varphi_n)$ | $Im_{LO}(n),$<br>$\sin(\varphi_n)$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 3 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 3 | 0 | $0\cdot\pi/2$ | 1 | 0 |
 
 	| Index,n | Phase, deg | Phase, rad | $Re_{LOn},$<br>$\cos(\varphi_n)$ | $Im_{LOn},$<br>$\sin(\varphi_n)$ |
 	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 1 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 2 | 0 | $0\cdot\pi/4$ | 1 | 0 |
-	| 3 | 0 | $0\cdot\pi/4$ | 1 | 0 |
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 1 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| 3 | 0 | $0\cdot\pi/2$ | 1 | 0 |
 
 	| Index,<br>n | Phase,<br>deg | Phase, rad |$Re_{LO}$|$Im_{LO}$|$Re_{INn}$|$Im_{INn}$|Mixing|$Re_{MIXn}$|$Im_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
-	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
-	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
+	| 1 | 90 | $1\cdot\pi/2$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
+	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
+	| 3 | 270 | $3\cdot\pi/2$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
 
 	| Index,<br>n | Phase,<br>deg | Phase,<br>rad |$I_{LOn}$|$Q_{LOn}$|$I_{INn}$|$Q_{INn}$|Mixing|$I_{MIXn}$|$Q_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$I_{IN0}$|$Q_{IN0}$| $(1\cdot I_{In0} - 0\cdot Q_{In0} )+j\cdot (1\cdot Q_{IN0} + 0\cdot I_{IN0})$ |$I_{IN0}$|$Q_{IN0}$|
-	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$I_{IN1}$|$Q_{IN1}$| $(0\cdot I_{IN1} - 1\cdot Q_{IN1} )+j\cdot (0\cdot Q_{IN1} + 1\cdot I_{IN1})$ |$-Q_{IN1}$|$I_{IN1}$|
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$I_{IN2}$|$Q_{IN2}$| $(-1\cdot I_{IN2} - 0\cdot Q_{IN2} )+j\cdot (-1\cdot Q_{IN2} + 0\cdot I_{IN2})$ |$-I_{IN2}$|$-Q_{IN2}$|
-	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$I_{IN3}$|$Q_{IN3}$| $(0\cdot I_{IN3} +1\cdot Q_{IN3} )+j\cdot (0\cdot Q_{IN3} -1\cdot I_{IN3})$ |$Q_{IN3}$|$-I_{IN3}$|
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |$I_{IN0}$|$Q_{IN0}$| $(1\cdot I_{In0} - 0\cdot Q_{In0} )+j\cdot (1\cdot Q_{IN0} + 0\cdot I_{IN0})$ |$I_{IN0}$|$Q_{IN0}$|
+	| 1 | 90 | $1\cdot\pi/2$ | 0 | 1 |$I_{IN1}$|$Q_{IN1}$| $(0\cdot I_{IN1} - 1\cdot Q_{IN1} )+j\cdot (0\cdot Q_{IN1} + 1\cdot I_{IN1})$ |$-Q_{IN1}$|$I_{IN1}$|
+	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |$I_{IN2}$|$Q_{IN2}$| $(-1\cdot I_{IN2} - 0\cdot Q_{IN2} )+j\cdot (-1\cdot Q_{IN2} + 0\cdot I_{IN2})$ |$-I_{IN2}$|$-Q_{IN2}$|
+	| 3 | 270 | $3\cdot\pi/2$ | 0 | -1 |$I_{IN3}$|$Q_{IN3}$| $(0\cdot I_{IN3} +1\cdot Q_{IN3} )+j\cdot (0\cdot Q_{IN3} -1\cdot I_{IN3})$ |$Q_{IN3}$|$-I_{IN3}$|
 
 
 	| Index,<br>n | Phase, rad |$Re_{LO}$|$Im_{LO}$|$Re_{INn}$|$Im_{INn}$|Mixing|$Re_{MIXn}$|$Im_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-	| 0 | $0\cdot\pi/4$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
-	| 1 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
-	| 2 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
-	| 3 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
+	| 0 | $0\cdot\pi/2$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
+	| 1 | $1\cdot\pi/2$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
+	| 2 | $2\cdot\pi/2$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
+	| 3 | $3\cdot\pi/2$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
 
 	| n | Phase,<br>deg | Phase, rad |$Re_{LO}$|$Im_{LO}$|$Re_{INn}$|$Im_{INn}$|Mixing|$Re_{MIXn}$|$Im_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/4$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
-	| 1 | 90 | $1\cdot\pi/4$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
-	| 2 | 180 | $2\cdot\pi/4$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
-	| 3 | 270 | $3\cdot\pi/4$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
-
+	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |$Re_{IN0}$|$Im_{IN0}$| $(1\cdot Re_{IN0} - 0\cdot Im_{IN0} )+j\cdot (1\cdot Im_{IN0} + 0\cdot Re_{IN0})$ |$Re_{IN0}$|$Im_{IN0}$|
+	| 1 | 90 | $1\cdot\pi/2$ | 0 | 1 |$Re_{IN1}$|$Im_{IN1}$| $(0\cdot Re_{IN1} - 1\cdot Im_{IN1} )+j\cdot (0\cdot Im_{IN1} + 1\cdot Re_{IN1})$ |$-Im_{IN1}$|$Re_{IN1}$|
+	| 2 | 180 | $2\cdot\pi/2$ | -1 | 0 |$Re_{IN2}$|$Im_{IN2}$| $(-1\cdot Re_{IN2} - 0\cdot Im_{IN2} )+j\cdot (-1\cdot Im_{IN2} + 0\cdot Re_{IN2})$ |$-Re_{IN2}$|$-Im_{IN2}$|
+	| 3 | 270 | $3\cdot\pi/2$ | 0 | -1 |$Re_{IN3}$|$Im_{IN3}$| $(0\cdot Re_{IN3} +1\cdot Im_{IN3} )+j\cdot (0\cdot Im_{IN3} -1\cdot Re_{IN3})$ |$Im_{IN3}$|$-Re_{IN3}$|
