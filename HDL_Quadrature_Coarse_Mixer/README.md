@@ -59,3 +59,17 @@ LO samples for $\pm F_{sample}$ (no shift, transit mode):
 	| 2 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_2}$|$Im_{IN_2}$| $(1\cdot Re_{IN_2} - 0\cdot Im_{IN_2} )+j\cdot (1\cdot Im_{IN_2} + 0\cdot Re_{IN_2})$ |$Re_{IN_2}$|$Im_{IN_2}$|
 	| 3 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_3}$|$Im_{IN_3}$| $(1\cdot Re_{IN_3} - 0\cdot Im_{IN_3} )+j\cdot (1\cdot Im_{IN_3} + 0\cdot Re_{IN_3})$ |$Re_{IN_3}$|$Im_{IN_3}$|
 
+# Parameters:
+**MixerType** - Supported frequency shift values.
+
+Valid values:
+*		MixerType==0: -Fsample/4 ; 
+		MixerType==1: +Fsample/4 ; 
+		MixerType==2: ±Fsample/2 ;  
+		MixerType>=3: +Fsample (No shift ) ;
+
+
+**DATA_WIDTH** - Bit width of input and output data buses.
+
+Valid values:
+*     DATA_WIDTH == 1,2,3..N
