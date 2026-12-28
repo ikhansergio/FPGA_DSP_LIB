@@ -25,7 +25,7 @@
 
 module HDL_Quadrature_Coarse_Mixer
 #(
-parameter MixerType = 0,        // MixerType==0: -Fsample/4 ; MixerType==1: +Fsample/4 ; MixerType==2: +Fsample/2 ;  MixerType>=3: +Fsample (No shift ) ;
+parameter MIXER_TYPE = 0,        // MIXER_TYPE==0: -Fsample/4 ; MIXER_TYPE==1: +Fsample/4 ; MIXER_TYPE==2: +Fsample/2 ;  MIXER_TYPE>=3: +Fsample (No shift ) ;
 parameter DATA_WIDTH = 16
 )
 (
@@ -43,7 +43,7 @@ output reg [DATA_WIDTH -1:0 ] Source_IM = 0
 
 wire [1:0] wPhaseAccumulatorIncValue;
 
-assign wPhaseAccumulatorIncValue = (MixerType == 0 ) ? 2'b11 : (MixerType == 1 ) ? 2'b01 : (MixerType == 2 ) ? 2'b10 : 2'b00 ;
+assign wPhaseAccumulatorIncValue = (MIXER_TYPE == 0 ) ? 2'b11 : (MIXER_TYPE == 1 ) ? 2'b01 : (MIXER_TYPE == 2 ) ? 2'b10 : 2'b00 ;
 
 reg  [1:0] PhaseAccumulator =0;
 
