@@ -42,22 +42,22 @@ LO samples for $- F_{sample}/4$:
 LO samples for $\pm F_{sample}/2$:
 *      n: 0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
-	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
-	| 1 | 180 | $2\cdot\pi/2$ | -1 | 0 |
-	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
-	| 3 | 180 | $2\cdot\pi/2$ | -1 | 0 |
+	| $n$ | $\varphi_n,$<br>$deg$ | $\varphi_n,$<br>$rad$ |$Re_{LO_n}$|$Im_{LO_n}$|$Re_{IN_n}$|$Im_{IN_n}$|$Mixing$|$Re_{MIXn}$|$Im_{MIXn}$|
+	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_0}$|$Im_{IN_0}$| $(1\cdot Re_{IN_0} - 0\cdot Im_{IN_0} )+j\cdot (1\cdot Im_{IN_0} + 0\cdot Re_{IN_0})$ |$Re_{IN_0}$|$Im_{IN_0}$|
+	| 1 | 180 | $2\cdot\pi/2$ | -1 | 0  |$Re_{IN_1}$|$Im_{IN_1}$| $(\text{-}1\cdot Re_{IN_1} - 0\cdot Im_{IN_1} )+j\cdot (\text{-}1\cdot Im_{IN_1} + 0\cdot Re_{IN_1})$ |$\text{-} Re_{IN_1}$|$\text{-} Im_{IN_1}$|
+	| 2 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_2}$|$Im_{IN_2}$| $(1\cdot Re_{IN_2} - 0\cdot Im_{IN_2} )+j\cdot (1\cdot Im_{IN_2} + 0\cdot Re_{IN_2})$ |$Re_{IN_2}$|$Im_{IN_2}$|
+	| 3 | 180 | $2\cdot\pi/2$ | -1 | 0  |$Re_{IN_3}$|$Im_{IN_3}$| $(\text{-}1\cdot Re_{IN_3} - 0\cdot Im_{IN_3} )+j\cdot (\text{-}1\cdot Im_{IN_3} + 0\cdot Re_{IN_3})$ |$\text{-} Re_{IN_3}$|$\text{-} Im_{IN_3}$|
 
 LO samples for $\pm F_{sample}$ (no shift, transit mode):
 *      n: 0, 1, 2, 3
 
-	| Index,n | Phase, deg | Phase, rad | $\boldsymbol{Re_{LO}}, \ \ \ (\cos(\varphi_n))$ | $Im_{LO}, \ \ \ (\sin(\varphi_n))$ |
-	| :---: | :---: | :---: | :---: | :---: |
-	| 0 | 0 | $0\cdot\pi/2$ | 1 | 0 |
-	| 1 | 0 | $0\cdot\pi/2$ | 1 | 0 |
-	| 2 | 0 | $0\cdot\pi/2$ | 1 | 0 |
-	| 3 | 0 | $0\cdot\pi/2$ | 1 | 0 |
+	| $n$ | $\varphi_n,$<br>$deg$ | $\varphi_n,$<br>$rad$ |$Re_{LO_n}$|$Im_{LO_n}$|$Re_{IN_n}$|$Im_{IN_n}$|$Mixing$|$Re_{MIXn}$|$Im_{MIXn}$|
+	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+	| 0 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_0}$|$Im_{IN_0}$| $(1\cdot Re_{IN_0} - 0\cdot Im_{IN_0} )+j\cdot (1\cdot Im_{IN_0} + 0\cdot Re_{IN_0})$ |$Re_{IN_0}$|$Im_{IN_0}$|
+	| 1 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_1}$|$Im_{IN_1}$| $(1\cdot Re_{IN_1} - 0\cdot Im_{IN_1} )+j\cdot (1\cdot Im_{IN_1} + 0\cdot Re_{IN_1})$ |$Re_{IN_1}$|$Im_{IN_1}$|
+	| 2 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_2}$|$Im_{IN_2}$| $(1\cdot Re_{IN_2} - 0\cdot Im_{IN_2} )+j\cdot (1\cdot Im_{IN_2} + 0\cdot Re_{IN_2})$ |$Re_{IN_2}$|$Im_{IN_2}$|
+	| 3 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_3}$|$Im_{IN_3}$| $(1\cdot Re_{IN_3} - 0\cdot Im_{IN_3} )+j\cdot (1\cdot Im_{IN_3} + 0\cdot Re_{IN_3})$ |$Re_{IN_3}$|$Im_{IN_3}$|
 
 
 *      Test Tables 
