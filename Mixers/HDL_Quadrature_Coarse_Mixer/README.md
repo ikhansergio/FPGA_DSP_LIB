@@ -1,3 +1,4 @@
+# The HDL_Quadrature_Coarse_Mixer.
 The HDL_Quadrature_Coarse_Mixer block is used to shift the spectrum of a complex signal by a fixed frequency. Available shift values ​​are $\pm F_{sample}/4$ and $F_{sample}/2$. These specific relationships between the local oscillator (LO) frequency and the sampling frequency (Fsamp) do not require computationally intensive mathematical operations. Instead, they involve a sequence of ±1 and 0 values. The complex multiplication of the input signal by the LO is replaced by a permutation of the input signal's quadrature components combined with sign inversions.
 
 In general, complex frequency can be described by Euler's formula:
