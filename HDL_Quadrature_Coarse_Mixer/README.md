@@ -3,23 +3,23 @@ The HDL_Quadrature_Coarse_Mixer block is used to shift the spectrum of a complex
 In general, complex frequency can be described by Euler's formula:
 
 ```math
-A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\cdot A\cdot\sin(\omega t + \varphi_0) = Re( t ) + i\cdot Im( t ) = I( t ) + i\cdot Q( t )
+A\cdot e^{i\cdot(\omega t + \varphi_0)} = A\cdot\cos(\omega t + \varphi_0) + i\cdot A\cdot\sin(\omega t + \varphi_0) = Re( t ) + i\cdot Im( t )
 ```
 
 The frequency of the local oscillator (LO), described by Euler's formula, is given by:
 
 ```math
-e^{i\cdot(\omega_{LO} \cdot t )} = cos(\omega_{LO} \cdot t ) + i\cdot \sin(\omega_{LO} \cdot t ) = Re_{LO}( t ) + i\cdot Im_{LO}( t ) = I_{LO}( t ) + i\cdot Q_{LO}( t )
+e^{i\cdot(\omega_{LO} \cdot t )} = cos(\omega_{LO} \cdot t ) + i\cdot \sin(\omega_{LO} \cdot t ) = Re_{LO}( t ) + i\cdot Im_{LO}( t )
 ```
 
 For digital implementation, the time variable t is replaced by the sample index n.
 
 ```math
-e^{i\cdot(\omega_{LO} \cdot n )} = cos(\omega_{LO} \cdot n ) + i\cdot \sin(\omega_{LO} \cdot n ) = Re_{LO}( n ) + i\cdot Im_{LO}( n ) = I_{LO}( n ) + i\cdot Q_{LO}( n )
+e^{i\cdot(\omega_{LO} \cdot n )} = cos(\omega_{LO} \cdot n ) + i\cdot \sin(\omega_{LO} \cdot n ) = Re_{LO}( n ) + i\cdot Im_{LO}( n )
 ```
 
 LO samples for $+ F_{sample}/4$:
-*      0, 1, 2, 3
+*      n: 0, 1, 2, 3
 
 	| $n$ | $\varphi_n,$<br>$deg$ | $\varphi_n,$<br>$rad$ |$Re_{LO_n}$|$Im_{LO_n}$|$Re_{IN_n}$|$Im_{IN_n}$|$Mixing$|$Re_{MIXn}$|$Im_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -31,7 +31,7 @@ LO samples for $+ F_{sample}/4$:
 
 
 LO samples for $- F_{sample}/4$:
-*      0, 1, 2, 3
+*      n: 0, 1, 2, 3
 	| $n$ | $\varphi_n,$<br>$deg$ | $\varphi_n,$<br>$rad$ |$Re_{LO_n}$|$Im_{LO_n}$|$Re_{IN_n}$|$Im_{IN_n}$|$Mixing$|$Re_{MIXn}$|$Im_{MIXn}$|
 	| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 	| 0 | 0 | $0\cdot\pi/2$   | 1  | 0  |$Re_{IN_0}$|$Im_{IN_0}$| $(1\cdot Re_{IN_0} - 0\cdot Im_{IN_0} )+j\cdot (1\cdot Im_{IN_0} + 0\cdot Re_{IN_0})$ |$Re_{IN_0}$|$Im_{IN_0}$|
