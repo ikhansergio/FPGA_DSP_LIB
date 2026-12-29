@@ -25,7 +25,7 @@
 
 module HDL_Quadrature_Coarse_Mixer
 #(
-parameter MIXER_TYPE = 0,        // MIXER_TYPE==0: -Fsample/4 ; MIXER_TYPE==1: +Fsample/4 ; MIXER_TYPE==2: +Fsample/2 ;  MIXER_TYPE>=3: +Fsample (No shift ) ;
+parameter MIXER_TYPE = 0,        // MIXER_TYPE==0: -Fsample/4 ; MIXER_TYPE==1: +Fsample/4 ; MIXER_TYPE==2: ±Fsample/2 ;  MIXER_TYPE>=3: ±Fsample (No shift ) ;
 parameter DATA_WIDTH = 16
 )
 (
