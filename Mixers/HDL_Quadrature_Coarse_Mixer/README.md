@@ -67,7 +67,7 @@ Valid values:
 *		MIXER_TYPE==0: -Fsample/4 ; 
 		MIXER_TYPE==1: +Fsample/4 ; 
 		MIXER_TYPE==2: ±Fsample/2 ;  
-		MIXER_TYPE>=3: +Fsample (No shift ) ;
+		MIXER_TYPE>=3: ±Fsample (No shift ) ;
 
 
 **DATA_WIDTH** - Bit width of input and output data buses.
